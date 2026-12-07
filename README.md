@@ -1,2 +1,2 @@
-# autonet2027.github.io
-# autonet2027
+# https://hakiri.github.io/autonet2027/
+# 
